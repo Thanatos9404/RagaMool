@@ -1,0 +1,16 @@
+{
+  "name": "ragamool",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --cwd frontend",
+    "build": "next build --cwd frontend",
+    "start": "next start --cwd frontend",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@headlessui/react": "^2.2.7",
+    "lucide-react": "^0.542.0",
+    "next": "14.0.0"
+  }
+}
